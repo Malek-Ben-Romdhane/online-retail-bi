@@ -1,0 +1,16 @@
+# Dépendances du projet Online Retail BI
+# Environnement de développement : Python 3.12.16
+
+pandas
+numpy
+openpyxl
+matplotlib
+seaborn
+plotly
+SQLAlchemy
+psycopg2-binary
+pygrametl
+streamlit
+scikit-learn
+atoti[jupyterlab]==6.2.4
+ipykernel
